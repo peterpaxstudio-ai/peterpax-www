@@ -22,7 +22,7 @@
     "solution": {
       "title": "Opinie pod kontrolą, bez dodatkowej pracy",
       "items": [
-        { "t": "Prosi o opinię", "d": "Automatycznie po wizycie lub zakupie, mailem albo SMS-em, bez Twojego udziału." },
+        { "t": "Prosi o opinię", "d": "Każdego klienta, automatycznie po wizycie lub zakupie, mailem albo SMS-em, bez Twojego udziału." },
         { "t": "Podpowiada odpowiedzi", "d": "Na każdą opinię w tonie Twojej firmy. Domyślnie czekają na Twoje zatwierdzenie i zawsze możesz je edytować." },
         { "t": "Powiadamia na bieżąco", "d": "O nowej opinii dowiadujesz się od razu, więc na skargę reagujesz szybko." },
         { "t": "Pokazuje opinie na Twojej stronie", "d": "Dzięki widgetowi z opiniami (zależnie od pakietu)." }
@@ -86,7 +86,7 @@
     "solution": {
       "title": "Reviews under control, with no extra work",
       "items": [
-        { "t": "Asks for a review", "d": "Automatically after a visit or purchase, by email or SMS, without your involvement." },
+        { "t": "Asks for a review", "d": "From every client, automatically after a visit or purchase, by email or SMS, without your involvement." },
         { "t": "Drafts replies", "d": "To every review, in your company's tone. By default they wait for your approval and you can always edit them." },
         { "t": "Notifies you in real time", "d": "You learn about a new review at once, so you react to a complaint quickly." },
         { "t": "Shows reviews on your website", "d": "With a reviews widget (depending on the plan)." }
