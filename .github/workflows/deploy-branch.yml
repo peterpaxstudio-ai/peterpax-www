@@ -8,8 +8,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # Codziennie o 10:00 UTC (11:00 czasu polskiego zimą, 12:00 latem).
-    - cron: '0 10 * * *'
+    # Codziennie o 03:17 UTC (04:17 czasu polskiego zimą, 05:17 latem).
+    # Wcześnie, bo GitHub bywa opóźniony o wiele godzin względem harmonogramu.
+    - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:
